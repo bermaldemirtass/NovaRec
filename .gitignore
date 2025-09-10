@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# Data & models
+data/raw/
+data/processed/*.npz
+data/processed/*.npy
+model_registry/
+*.pickle
+*.pkl
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+logs/
+*.log
