@@ -1,16 +1,26 @@
-# NovaRec — Universal Recommendation System (Starter)
+# NovaRec 🎬
 
-## Demo Screenshots
+**End-to-End Universal Recommender System** built on the [MovieLens-100K dataset](https://grouplens.org/datasets/movielens/).  
 
-![Streamlit Demo 1](assets/NovaRec1.png)
+NovaRec is a modular recommender system starter that combines classical collaborative filtering with modern serving tools.  
+
+### ✨ Features
+- 🎯 **SVD Model** (Surprise) for personalized recommendations  
+- 🖥️ **Interactive Streamlit demo**  
+- ⚡ **FastAPI service** for easy integration  
+- 📊 Modular pipeline for **data prep**, **training**, and **evaluation**  
+- 🚀 Extensible — roadmap includes LightFM & Two-Tower models  
+
+---
+
+## 📸 Demo Screenshots
+
+![Streamlit Demo 1](assets/NovaRec1.png)  
 ![Streamlit Demo 2](assets/NovaRec2.png)
 
+---
 
-This is a minimal, working starter for your universal recommendation system.
-It includes: dataset download (MovieLens-100K), SVD training (Surprise), a basic FastAPI service,
-and a Streamlit demo. LightFM/two-tower are planned next steps.
-
-## Quickstart
+## ⚡ Quickstart
 
 ```bash
 # 1) create env
@@ -29,12 +39,8 @@ python -m src.data.prepare_splits --raw data/raw/ml-100k --out data/processed
 python -m src.pipeline.train --algo svd --data data/processed --save model_registry/svd_model.pkl
 
 # 6) run Streamlit app
-streamlit run app/streamlit_app.py
+python -m streamlit run app/streamlit_app.py
 
 # 7) run API service (optional)
 uvicorn api.main:app --reload --port 8000
-```
 
-## Notes
-- LightFM (hybrid) can be added after SVD is working.
-- If you face any build issues later with LightFM on macOS, install OpenMP: `brew install libomp`.
