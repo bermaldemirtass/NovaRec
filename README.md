@@ -1,5 +1,11 @@
 # NovaRec — Universal Recommendation System (Starter)
 
+## Demo Screenshots
+
+![Streamlit Demo 1](assets/NovaRec1.png)
+![Streamlit Demo 2](assets/NovaRec2.png)
+
+
 This is a minimal, working starter for your universal recommendation system.
 It includes: dataset download (MovieLens-100K), SVD training (Surprise), a basic FastAPI service,
 and a Streamlit demo. LightFM/two-tower are planned next steps.
